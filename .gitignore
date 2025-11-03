@@ -1,0 +1,9 @@
+#Esto va a ignorar la carpeta streamlit.
+.streamlit
+
+#Esto ignora el entorno virtual
+.env
+.venv
+
+#Ignorar el archivo txt
+.txt
